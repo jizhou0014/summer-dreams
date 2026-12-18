@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>返夏 · 林野的电脑</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="assets-bg.js"></script>
+</head>
+<body>
+
+<div id="boot" class="boot hidden" aria-label="电脑开机">
+  <div class="boot-screen" id="boot-screen">
+    <div class="boot-standby" id="boot-standby">
+      <button class="boot-power" id="boot-power" type="button" aria-label="开机" title="开机">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2v8.6"/><path d="M6.9 6.9a7.6 7.6 0 1 0 10.2 0"/></svg>
+      </button>
+    </div>
+    <div class="boot-panel boot-oem" aria-hidden="true">
+      <div class="boot-oem-head">
+        <span class="boot-oem-brand">SUNNY</span>
+        <span class="boot-oem-rule"></span>
+        <span class="boot-oem-sub">COMPUTER</span>
+      </div>
+      <div class="boot-post">
+        <div class="post-row" data-post="cpu"><span>Main Processor</span><b>Intel(R) Pentium(R) Dual CPU E5200 @ 2.50GHz</b></div>
+        <div class="post-row" data-post="mem"><span>Memory Test</span><b><i id="post-mem">0</i>K OK</b></div>
+        <div class="post-row post-gap" data-post="ide"><span>Detecting IDE drives ...</span></div>
+        <div class="post-row" data-post="drv1"><span>Primary Master</span><b>SUNNY SSD 120GB</b></div>
+        <div class="post-row" data-post="drv2"><span>Primary Slave</span><b>None</b></div>
+        <div class="post-row" data-post="drv3"><span>Secondary Master</span><b>HL-DT-ST DVDRAM GH24NS</b></div>
+        <div class="post-row" data-post="drv4"><span>Secondary Slave</span><b>None</b></div>
+        <div class="post-row post-gap" data-post="usb"><span>USB Device(s)</span><b>1 Keyboard, 1 Mouse</b></div>
+      </div>
+      <span class="boot-oem-hint">Press DEL to enter SETUP, F12 to Boot Menu</span>
+    </div>
+    <div class="boot-panel boot-load" role="status" aria-live="polite">
+      <span class="boot-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+    <div class="boot-panel boot-welcome" aria-hidden="true">
+      <span class="boot-avatar"><i class="fas fa-user"></i></span>
+      <span class="boot-welcome-name">林野</span>
+      <span class="boot-welcome-state">欢迎</span>
+      <span class="boot-dots boot-dots-sm"><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+  </div>
+</div>
+
+
+<div id="desktop" class="desktop">
+  <div class="wallpaper"></div>
+  <div class="wallpaper-tint"></div>
+
+  <div class="desktop-icons" id="desktop-icons">
+    <div class="dicon" data-app="news"><div class="icon-img" style="background-color:#8a6d3b"><i class="fas fa-newspaper"></i></div><div class="icon-label">本地晚报</div></div>
+    <div class="dicon" data-app="computer"><div class="icon-img" style="background-color:#2196F3"><i class="fas fa-folder"></i></div><div class="icon-label">文件夹</div></div>
+    <div class="dicon" data-app="browser"><div class="icon-img" style="background-color:#FF5252"><i class="fas fa-globe"></i></div><div class="icon-label">论坛</div></div>
+    <div class="dicon" data-app="wechat"><div class="icon-img" style="background-color:#4CAF50"><i class="fas fa-comment-dots"></i></div><div class="icon-label">聊天软件</div></div>
+    <div class="dicon" data-app="notes"><div class="icon-img" style="background-color:#FF9800"><i class="fas fa-sticky-note"></i></div><div class="icon-label">记事本</div></div>
+    <div class="dicon" data-app="recycle"><div class="icon-img" style="background-color:#78909C"><i class="fas fa-trash-alt"></i></div><div class="icon-label">回收站</div></div>
+  </div>
+
+  <div id="windows" class="windows-layer"></div>
+
+  <div class="taskbar" id="taskbar">
+    <div class="start-menu" id="start-menu">
+      <div class="power-btn" id="start-btn" title="开始"><i class="fas fa-power-off"></i></div>
+      <div class="task-apps" id="task-apps"></div>
+    </div>
+    <div class="taskbar-spacer"></div>
+    <div class="system-tray" id="tray">
+      <div class="tray-icon" id="tray-speaker" title="声音"><i class="fas fa-volume-up"></i></div>
+      <div class="tray-icon" title="网络"><i class="fas fa-wifi"></i></div>
+      <div class="time-display"><div id="tray-clock">01:47</div><div class="date-display">2026/7/14</div></div>
+    </div>
+  </div>
+
+  <div class="start-panel" id="start-panel">
+    <div class="sp-head"><i class="fas fa-user-circle"></i> 林野</div>
+    <div class="sp-list">
+      <div class="sp-row" data-app="news"><span class="sp-ico" style="background:#8a6d3b"><i class="fas fa-newspaper"></i></span>本地晚报</div>
+      <div class="sp-row" data-app="browser"><span class="sp-ico" style="background:#FF5252"><i class="fas fa-globe"></i></span>论坛</div>
+      <div class="sp-row" data-app="wechat"><span class="sp-ico" style="background:#4CAF50"><i class="fas fa-comment-dots"></i></span>聊天软件</div>
+      <div class="sp-row" data-app="notes"><span class="sp-ico" style="background:#FF9800"><i class="fas fa-sticky-note"></i></span>记事本</div>
+      <div class="sp-row" data-app="computer"><span class="sp-ico" style="background:#2196F3"><i class="fas fa-folder"></i></span>文件夹</div>
+      <div class="sp-row" data-app="recycle"><span class="sp-ico" style="background:#78909C"><i class="fas fa-trash-alt"></i></span>回收站</div>
+    </div>
+    <div class="sp-foot">
+      <div class="sp-reset" id="start-intro"><i class="fas fa-book-open"></i> 重看开场</div>
+      <div class="sp-reset" id="start-export"><i class="fas fa-download"></i> 导出存档</div>
+      <div class="sp-reset" id="start-import"><i class="fas fa-upload"></i> 导入存档</div>
+      <div class="sp-reset" id="start-reset"><i class="fas fa-redo"></i> 重新开始</div>
+      <input type="file" id="import-file" accept=".json,application/json" hidden>
+    </div>
+  </div>
+
+  <div class="msg-pop" id="msg-pop">
+    <div class="msg-pop-head"><span class="msg-app" style="background:#4CAF50"><i class="fas fa-comment-dots"></i></span><b>聊天软件</b><span class="msg-pop-x" id="msg-pop-x">×</span></div>
+    <div class="msg-pop-body" id="msg-pop-body"></div>
+    <div class="msg-pop-foot"><button class="msg-open-btn" id="msg-open-btn">打开聊天</button></div>
+  </div>
+</div>
+
+<script src="assets-scenes.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
